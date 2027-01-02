@@ -66,49 +66,14 @@
                             <mask id="mask-12" fill="white">
                                 <use xlink:href="#path-11"></use>
                             </mask>
-                            <g transform="translate(0, 0.000000)" mask="url(#mask-12)">
-                <image x="0" y="0" width="64" height="64" xlink:href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwQDAwQEBAQFBQQFBwsHBwYGBw4KCggLEA4RERAOEA8SFBoWEhMYEw8QFh8XGBsbHR0dERYgIh8cIhocHRz/2wBDAQUFBQcGBw0HBw0cEhASHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBz/wAARCAAwADADAREAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAABggEBQcBA//EADAQAAEDAwMCBAUDBQAAAAAAAAECAwQABREGEiEHMRRRYZETFSJBgSNxoRcycsHw/8QAGgEAAgMBAQAAAAAAAAAAAAAAAgUBAwQGAP/EACYRAAICAQMEAQUBAAAAAAAAAAABAgMRBBIhBRMxQVEiMkJxocH/2gAMAwEAAhEDEQA/AFlbinHaiM51MGROdcjxWyTt5UEkke3lVM7MGmqrPJK/pnqKYlhUdq4OFfASmMsKz+ar7qL+w/g8JfT/AFzp9ReXZ7mEN8qLjSsEfmp7q+QXp38EZb3jkhRRtcTwof7x9v2q2MsmWcNrIT8f6TxRAhMy2OMiiK8jHdCdHQokB+5KZDjz7xCFLTkpQO2PyTSq+TcsD/SQSjkZCPFQGkfpndjgV5LgufkHNTwztXlshGOcjOapsyi2GGhK+r+lItm1YZsJosokLQpSEjA+rv8AzW7TyykKNZFJsCJMf6TxzWsX5Ldo8dqIrGq6fW66M6MtLTQkh0BW4RH0IKjk7crIUAMeWT2pRY1Kxj+mMo1JNcmjWGTeYdtmtXFx4LbbKmgtz4q0/wCStoz7ULcllZNUYppMFZNhvikrkIQ7KUtWRI8c7k+obKduPTj96H8ct8gNPfhLgzrqdoqTf7hHiIWlLzEdalObSrJSeAAPPNHp7e2uSnU0O54XHAtsgqKTmmwiLdtKdvaiAG96QXrxGnrZtWCjwzYx6pGw/wApNKLVtsZ0WlkpVRLTUN7vzE+YbQmIth1kpWp1tSilWeOxHAHNV7/ODaq00WWnbpJ+Ssxn3UCSG8qABTtP3A9KjdxgiaS5M41Hfo9m+f3GTIbDrURxuMCRlTqxtTt9e/4oqYOUkjLfbsg236FXlIGw04OeJae1EAH/AEx1k5pa7fCW9siySEkqPCVfb37e1ZNVU5x3R8o3aG/tz2y8MZG2u2+8xWpUdUAurSNxkZcwPIZOB+KXwclwjoIXOKwmDWqtVWvTqUxIXhw66VbjHTtO4fbFQ05PLK7bcvLZh/U156I3aHLiVNuzQ4oBXYEbe/vTDRRct20UdQylFszeYohJrULyakjFEAUup5j7EVpEZex3duCgcEKHI/70q6qGU2eTxJDI2/TKNVWm23i0Xl61Knx0vqZThTaVqH1ADjbznjNIZPa3FrwdCo7kpRfkl2fQFu0/IVebzcXZi4qS4p987W0AeQ5qMym9sUFGpQ+qTML1rq13qrryPGiIULYwv4bW0f2tjlSj6kDPsKdQitFp5T9/6cp13qaqpnf6S4/fr+gzc7nHbnTWAf0m3lIbWOQUg8UUKZuuM/bXIGgunPTVyu+5pZP/2Q=="></image>
-              </g>
+                            
                         </g>
                         <text id="Favorite-publication" font-family="system-ui,-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Ubuntu,Segoe UI,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol" font-size="24" font-weight="normal" line-spacing="30" fill="#FFFFFF">
                             <tspan x="0" y="22">Favorite publications</tspan>
                         </text>
                     </g>
                     <g id="tags" transform="translate(0.000000, 156.000000)">
-                        <g transform="translate(0.000000, 0)">
-              <g id="bar" transform="translate(0.000000, 42.000000)">
-                <rect id="Bg" fill="#525866" x="0" y="0" width="320" height="4" rx="2"></rect>
-                <rect id="Fill" fill="#F5F8FC" x="0" y="0" width="320" height="4" rx="2"></rect>
-              </g>
-              <text id="Javascript" font-family="system-ui,-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Ubuntu,Segoe UI,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol" font-size="24" font-weight="normal" line-spacing="30" fill="#FFFFFF">
-                <tspan x="0" y="22">Javascript</tspan>
-              </text>
-              <text id="79" font-family="system-ui,-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Ubuntu,Segoe UI,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol" font-size="40" font-weight="bold" line-spacing="48" fill="#FFFFFF">
-                <tspan x="336" y="43">1</tspan>
-              </text>
-            </g>,<g transform="translate(0.000000, 66)">
-              <g id="bar" transform="translate(0.000000, 42.000000)">
-                <rect id="Bg" fill="#525866" x="0" y="0" width="320" height="4" rx="2"></rect>
-                <rect id="Fill" fill="#F5F8FC" x="0" y="0" width="320" height="4" rx="2"></rect>
-              </g>
-              <text id="Javascript" font-family="system-ui,-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Ubuntu,Segoe UI,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol" font-size="24" font-weight="normal" line-spacing="30" fill="#FFFFFF">
-                <tspan x="0" y="22">Typescript</tspan>
-              </text>
-              <text id="79" font-family="system-ui,-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Ubuntu,Segoe UI,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol" font-size="40" font-weight="bold" line-spacing="48" fill="#FFFFFF">
-                <tspan x="336" y="43">1</tspan>
-              </text>
-            </g>,<g transform="translate(0.000000, 132)">
-              <g id="bar" transform="translate(0.000000, 42.000000)">
-                <rect id="Bg" fill="#525866" x="0" y="0" width="320" height="4" rx="2"></rect>
-                <rect id="Fill" fill="#F5F8FC" x="0" y="0" width="320" height="4" rx="2"></rect>
-              </g>
-              <text id="Javascript" font-family="system-ui,-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Ubuntu,Segoe UI,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol" font-size="24" font-weight="normal" line-spacing="30" fill="#FFFFFF">
-                <tspan x="0" y="22">Type Systems</tspan>
-              </text>
-              <text id="79" font-family="system-ui,-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Ubuntu,Segoe UI,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol" font-size="40" font-weight="bold" line-spacing="48" fill="#FFFFFF">
-                <tspan x="336" y="43">1</tspan>
-              </text>
-            </g>
+                        
                     </g>
                     <g id="total" transform="translate(-0.000000, 0.000000)">
                         <text id="219" font-family="system-ui,-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Ubuntu,Segoe UI,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol" font-size="80" font-weight="bold" line-spacing="86" fill="#FFFFFF">
